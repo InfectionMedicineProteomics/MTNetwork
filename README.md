@@ -16,7 +16,7 @@ A full examples for usage is available in the notesbook provided in this reposit
 
 # Example
 
-A digital family model can be easily built using the following code as an example
+A molecular twin network can be easily built using the following code as an example
 
 ```python
 from mtnetwork import MolecularTwinNetwork
